@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Parser</title>
+</head>
+<body style="font-family: Arial, sans-serif; padding: 30px; max-width: 800px; margin: 0 auto;">
+    <h2>AI Invoice Processing Engine</h2>
+    
+    <label style="display: block; margin-bottom: 10px; font-weight: bold;">Take a photo or upload invoice:</label>
+    <input type="file" accept="image/*" capture="environment" id="cameraInput" style="margin-bottom: 20px;" />
+    
+    <div id="status" style="font-weight: bold; color: #555; margin-bottom: 20px;">Status: Ready.</div>
+    
+    <table border="1" id="outputTable" style="display: none; width: 100%; border-collapse: collapse; margin-top: 20px;">
+        <thead>
+            <tr style="background-color: #eee;">
+                <th style="padding: 10px;">Drug Name</th>
+                <th style="padding: 10px;">Batch</th>
+                <th style="padding: 10px;">Expiry</th>
+                <th style="padding: 10px;">Qty</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
